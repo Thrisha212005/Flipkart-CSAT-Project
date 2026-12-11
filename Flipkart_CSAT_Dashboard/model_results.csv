@@ -1,0 +1,6 @@
+,Accuracy,Precision,Recall,F1,ROC-AUC
+Logistic Regression,0.623,0.259,0.617,0.365,0.67
+Random Forest,0.671,0.292,0.614,0.395,0.702
+Gradient Boosting,0.669,0.291,0.619,0.396,0.705
+Random Forest (tuned),0.671,0.292,0.614,0.395,0.702
+Gradient Boosting (tuned),0.667,0.291,0.625,0.397,0.704
