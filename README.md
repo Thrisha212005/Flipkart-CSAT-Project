@@ -34,7 +34,7 @@ The riskiest 20% of cases flagged by the model contain about 40% of all dissatis
 |---|---|
 | `Flipkart_CSAT_Project.ipynb` | The full analysis: data exploration, cleaning, features, models and conclusions |
 | `Customer_support_data.csv` | The raw dataset (needed only to run the notebook) |
-| `dashboard/` | The interactive dashboard: `app.py`, `dashboard_data.csv` (processed data), `prepare_data.py` (rebuilds it from the raw data), the saved model and its result files |
+| `Flipkart_CSAT_Dashboard/` | The interactive dashboard: `app.py`, `dashboard_data.csv` (processed data), `prepare_data.py` (rebuilds it from the raw data), the saved model and its result files |
 
 ## How to run
 
@@ -43,7 +43,7 @@ The riskiest 20% of cases flagged by the model contain about 40% of all dissatis
 **Dashboard:**
 
 ```
-cd dashboard
+cd Flipkart_CSAT_Dashboard
 pip install -r requirements.txt
 streamlit run app.py
 ```
